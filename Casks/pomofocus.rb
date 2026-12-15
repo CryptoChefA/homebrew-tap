@@ -1,6 +1,6 @@
 cask "pomofocus" do
-  version "0.28.4"
-  sha256 "4e518c5c904330f27c6bf420a749894334a69181564e87d88b2408c2f6311a8b"
+  version "0.28.5"
+  sha256 "35ee4cf41a52b145fb2960db1397c15511288cb18ffb4eda258252b881ba5638"
 
   url "https://github.com/CryptoChefA/pomofocus-mac/releases/download/v#{version}/Pomofocus.zip"
   name "Pomofocus for Mac"
